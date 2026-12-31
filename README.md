@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/37048406/README.1.md)
+
 # Used Car Price Prediction
 
 A machine learning project that estimates the price of a used car from its details.
